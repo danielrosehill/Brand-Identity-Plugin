@@ -1,0 +1,14 @@
+{
+  "$comment": "fal endpoints for logo work, by alias. usd = list price per image at about 1 MP when checked; scripts/fal_images.py asks the live pricing API first and falls back to this. Any fal text-to-image endpoint id works in place of an alias.",
+  "checked": "2026-12-15",
+  "aliases": {
+    "draft":  {"endpoint": "recraft/v4.1/flash/v2/text-to-image", "usd": 0.007, "output": "raster", "params": {"image_size": "square_hd"}, "when": "First wide round of 20 or more concepts"},
+    "vector": {"endpoint": "fal-ai/recraft/v4.1/text-to-vector", "usd": 0.08, "output": "svg", "params": {"image_size": "square_hd"}, "when": "Finalists: real SVG paths, recolourable and scalable"},
+    "illustrated": {"endpoint": "google/nano-banana-2.1", "usd": 0.04, "output": "raster", "params": {"aspect_ratio": "1:1", "resolution": "1K"}, "when": "Mascots and illustrated marks"},
+    "cheap":  {"endpoint": "blackforestlabs/flux-3/klein/text-to-image", "usd": 0.0095, "output": "raster", "params": {"image_size": "square_hd", "enable_prompt_expansion": false}, "when": "Second opinion on style from a different model family"}
+  },
+  "tools": {
+    "remove-background": {"endpoint": "recraft/remove-background", "params": {"output_format": "png"}, "when": "Backgrounds that are not one flat colour"},
+    "vectorize": {"endpoint": "fal-ai/recraft/vectorize", "params": {}, "when": "Turning a chosen raster logo into SVG"}
+  }
+}

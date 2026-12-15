@@ -1,0 +1,9 @@
+{
+  "name": "brand-identity",
+  "version": "1.0.0",
+  "description": "Brand identity for side projects: explore logos on fal, compare fonts and colours, set a font stack, then codify it as a brand guidelines PDF and a ready-to-share brand folder.",
+  "author": {"name": "Daniel Rosehill", "url": "https://github.com/danielrosehill"},
+  "repository": "https://github.com/danielrosehill/Brand-Identity-Plugin",
+  "license": "MIT",
+  "keywords": ["brand", "logo", "fonts", "typography", "colour-palette", "brand-guidelines", "typst", "fal"]
+}
